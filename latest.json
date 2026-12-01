@@ -1,0 +1,15 @@
+{
+  "payload": {
+    "version": "0.1.0",
+    "date": "2026-12-01",
+    "notes": "Primera versión beta de SofySync: sincronización multicámara por audio, exportación para DaVinci Resolve y Premiere Pro, prueba gratis de 3 días.",
+    "kid": "k1",
+    "page": "https://github.com/hectorduchefilm-cmd/sofysync-descargas/releases/tag/v0.1.0",
+    "downloads": {
+      "mac-arm64": "https://github.com/hectorduchefilm-cmd/sofysync-descargas/releases/download/v0.1.0/SofySync-0.1.0-mac-apple-silicon.dmg",
+      "mac-x64": "https://github.com/hectorduchefilm-cmd/sofysync-descargas/releases/download/v0.1.0/SofySync-0.1.0-mac-intel.dmg",
+      "windows-x64": "https://github.com/hectorduchefilm-cmd/sofysync-descargas/releases/download/v0.1.0/SofySync-0.1.0-windows-x64-instalador.exe"
+    }
+  },
+  "sig": "LSZBJYgsWr3JB2xL1ieYZfT8GwXV0rFwlQBUGmOWuXmON55oBQAtbDKvTJn9-Q-_NSVq-Sgt6UF9Mt46fEM_CQ"
+}
