@@ -1,0 +1,35 @@
+SofySync — Avisos de licencias de terceros
+==========================================
+
+SofySync es software de HectorDucheFilm. Incluye los siguientes componentes de
+terceros, cada uno bajo su propia licencia:
+
+FFmpeg (ffmpeg y ffprobe)
+  Licencia: GNU Lesser General Public License (LGPL) versión 2.1 o posterior.
+  Se distribuye como programas independientes, compilados sin componentes GPL.
+  Código fuente: https://ffmpeg.org/download.html  (versión incluida: ver
+  «ffmpeg -version» en la carpeta bin). Si querés una copia del código fuente
+  exacto usado, pedila a HectorDucheFilm y se te enviará sin costo.
+
+Qt 6 / PySide6 (Qt for Python)
+  Licencia: GNU LGPL versión 3.  https://www.qt.io/licensing  ·  https://code.qt.io
+  Se incluyen como bibliotecas dinámicas sin modificar; podés reemplazarlas por
+  otra versión compatible.
+
+Python
+  Licencia: Python Software Foundation License.  https://www.python.org
+
+NumPy y SciPy
+  Licencia: BSD de 3 cláusulas.  https://numpy.org  ·  https://scipy.org
+
+cryptography
+  Licencia: Apache 2.0 o BSD.  https://cryptography.io
+
+keyring
+  Licencia: MIT.  https://github.com/jaraco/keyring
+
+Plus Jakarta Sans (en el logo)
+  Licencia: SIL Open Font License 1.1.
+
+El resto de SofySync (código, diseño, logo) es propiedad de HectorDucheFilm.
+Todos los derechos reservados.
